@@ -1,0 +1,21 @@
+Restaurant,Cuisine,Price_Range,Rating,Review_Count
+La Bella Italia,Italian,$$,4.5,127
+Sakura Sushi,Japanese,$$$,4.8,89
+Taco Fiesta,Mexican,$,4.2,156
+Le Petit Bistro,French,$$$$,4.6,67
+Spice Garden,Indian,$$,4.4,134
+Golden Dragon,Chinese,$$,4.1,98
+Burger Palace,American,$,4.0,203
+Mediterranean Delight,Greek,$$,4.3,112
+Pho Express,Vietnamese,$,4.7,145
+Steakhouse Prime,Steakhouse,$$$$,4.9,78
+Pizza Corner,Italian,$,4.1,167
+Thai Spice,Thai,$$,4.5,123
+BBQ Joint,Barbecue,$$,4.4,156
+Seafood Harbor,Seafood,$$$,4.6,89
+Veggie Delight,Vegetarian,$$,4.3,134
+Ramen House,Japanese,$$,4.7,98
+Cafe Paris,French,$$,4.2,145
+Mama's Kitchen,Home Cooking,$,4.0,178
+Fusion Cuisine,Fusion,$$$,4.8,67
+Deli Corner,Deli,$,4.1,189 

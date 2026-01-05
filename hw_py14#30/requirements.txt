@@ -1,0 +1,10 @@
+# Required packages for Homework #2 (Excel Analysis)
+# Install with: pip install -r requirements.txt
+
+pandas>=1.5.0
+openpyxl>=3.0.0
+prettytable>=3.0.0
+
+# Note: Excel files are located in the excel_files/ folder
+# CSV files are located in the csv_files/ folder  
+# Text files are located in the text_files/ folder 
